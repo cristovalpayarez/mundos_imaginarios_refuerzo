@@ -1,0 +1,28 @@
+{
+  "name": "versos-ia",
+  "version": "1.0.0",
+  "description": "Generador de versos narrados y audio para las pantallas de carga de mundos imaginarios.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "mock": "node pruebas/mock-servidor.js"
+  },
+  "keywords": [
+    "versos",
+    "generador",
+    "ia",
+    "text-to-speech",
+    "fetch",
+    "sena",
+    "nodejs"
+  ],
+  "author": "Aprendiz SENA",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "dependencies": {
+    "object-hash": "^3.0.0"
+  }
+}
