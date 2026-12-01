@@ -1,0 +1,11 @@
+
+> versos-ia@1.0.0 start
+> node src/index.js Una tormenta eléctrica amenaza la ciudad flotante Aerópolis, un archipiélago de islas que flotan sobre las nubes nostalgia miedo esperanza
+
+Paso 1: mundo guardado en data/mundo_62ed257a.json
+Paso 2: el verso ya existía, no se llamó al modelo de texto.
+
+Error: Falta la variable VOZ_API_KEY en el archivo .env. Copia .env.example a .env y pega tu clave (sin comillas ni espacios).
+
+Los archivos de los pasos anteriores se conservan.
+Corrige el problema y ejecuta el mismo comando: el programa continúa donde quedó.

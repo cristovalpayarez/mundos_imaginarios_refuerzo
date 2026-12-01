@@ -1,0 +1,10 @@
+
+> versos-ia@1.0.0 start
+> node src/index.js Error provocado: sin conexion Un mundo de prueba nostalgia miedo esperanza
+
+Paso 1: mundo guardado en data/mundo_4486ed0e.json
+
+Error: No se pudo conectar. Revisa tu internet o la URL del archivo .env.
+
+Los archivos de los pasos anteriores se conservan.
+Corrige el problema y ejecuta el mismo comando: el programa continúa donde quedó.

@@ -1,0 +1,11 @@
+
+> versos-ia@1.0.0 start
+> node src/index.js Error provocado: URL inexistente Un mundo de prueba nostalgia miedo esperanza
+
+Paso 1: mundo guardado en data/mundo_9d3deb2e.json
+
+Error: El modelo o la URL no existen. Revisa TEXTO_URL, VOZ_URL, TEXTO_MODELO o VOZ_MODELO en tu .env (los proveedores retiran modelos con el tiempo).
+   Detalle del servicio: <!DOCTYPE html> <html lang="en"> <head> <meta charset="utf-8"> <title>Error</title> </head> <body> <pre>Cannot POST /no-existe</pre> </body> </html>
+
+Los archivos de los pasos anteriores se conservan.
+Corrige el problema y ejecuta el mismo comando: el programa continúa donde quedó.

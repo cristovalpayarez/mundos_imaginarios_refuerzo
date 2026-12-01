@@ -1,0 +1,31 @@
+npm notice
+npm notice package: versos-ia@1.0.0
+npm notice Tarball Contents
+npm notice 431B .env
+npm notice 431B .env.backup
+npm notice 2.5kB .env.example
+npm notice 41B .gitignore.off
+npm notice 284B data/mundo_62ed257a.json
+npm notice 555B evidencias/01-ejecucion-mundo-1.txt
+npm notice 1.1kB evidencias/05-publish-dry-run-con-gitignore.txt
+npm notice 0B evidencias/06-publish-dry-run-sin-gitignore.txt
+npm notice 570B package.json
+npm notice 5.0kB pruebas/mock-servidor.js
+npm notice 6.2kB src/config.js
+npm notice 3.1kB src/index.js
+npm notice 4.8kB src/mundo.js
+npm notice 3.8kB src/verso.js
+npm notice 3.0kB src/voz.js
+npm notice 112B versos/mundo_62ed257a.txt
+npm notice Tarball Details
+npm notice name: versos-ia
+npm notice version: 1.0.0
+npm notice filename: versos-ia-1.0.0.tgz
+npm notice package size: 10.8 kB
+npm notice unpacked size: 31.9 kB
+npm notice shasum: 4f80128a5f33e102e303f62f3e3caa7c93902aa3
+npm notice integrity: sha512-j0A38wWWVGxxc[...]7l+8y14nxZH3w==
+npm notice total files: 16
+npm notice
+npm notice Publishing to https://registry.npmjs.org/ with tag latest and default access (dry-run)
++ versos-ia@1.0.0

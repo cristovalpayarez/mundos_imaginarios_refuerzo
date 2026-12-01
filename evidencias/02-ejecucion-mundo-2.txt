@@ -1,0 +1,11 @@
+
+> versos-ia@1.0.0 start
+> node src/index.js Un faro abandonado despierta en el fondo del mar Ámbar, una ciudad sumergida que brilla con peces de luz soledad asombro culpa
+
+Paso 1: mundo guardado en data/mundo_f5d0a858.json
+Paso 2: verso guardado en versos/mundo_f5d0a858.txt
+
+Error: Falta la variable VOZ_API_KEY en el archivo .env. Copia .env.example a .env y pega tu clave (sin comillas ni espacios).
+
+Los archivos de los pasos anteriores se conservan.
+Corrige el problema y ejecuta el mismo comando: el programa continúa donde quedó.

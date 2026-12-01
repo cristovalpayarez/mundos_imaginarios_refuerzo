@@ -1,0 +1,27 @@
+npm warn gitignore-fallback No .npmignore file found, using .gitignore for file exclusion. Consider creating a .npmignore file to explicitly control published files.
+npm notice
+npm notice package: versos-ia@1.0.0
+npm notice Tarball Contents
+npm notice 2.5kB .env.example
+npm notice 555B evidencias/01-ejecucion-mundo-1.txt
+npm notice 166B evidencias/05-publish-dry-run-con-gitignore.txt
+npm notice 1.1kB evidencias/06-publish-dry-run-sin-gitignore.txt
+npm notice 570B package.json
+npm notice 5.0kB pruebas/mock-servidor.js
+npm notice 6.2kB src/config.js
+npm notice 3.1kB src/index.js
+npm notice 4.8kB src/mundo.js
+npm notice 3.8kB src/verso.js
+npm notice 3.0kB src/voz.js
+npm notice Tarball Details
+npm notice name: versos-ia
+npm notice version: 1.0.0
+npm notice filename: versos-ia-1.0.0.tgz
+npm notice package size: 10.5 kB
+npm notice unpacked size: 30.8 kB
+npm notice shasum: 79ab4677ad8c778b61795b2326f196e9b64a4737
+npm notice integrity: sha512-r33ZB3LvUU+re[...]BJeq9xHAlYn0w==
+npm notice total files: 11
+npm notice
+npm notice Publishing to https://registry.npmjs.org/ with tag latest and default access (dry-run)
++ versos-ia@1.0.0
